@@ -20,9 +20,7 @@ function PANEL:Init()
     self.targetBox:SetTall(30)
     self.targetBox:SetValue("Select Target Player")
     for _, ply in ipairs(player.GetAll()) do
-        if ply ~= LocalPlayer() then
             self.targetBox:AddChoice(ply:Nick(), ply)
-        end
     end
     self.targetBox.OnSelect = function(_, _, _, data)
         self.target = data
