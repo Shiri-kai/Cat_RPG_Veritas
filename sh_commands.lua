@@ -291,6 +291,15 @@ ix.command.Add("GMContestedRoll", {
 	end
 })
 
+ix.command.Add("GMContestMenu", {
+    description = "Open the GM contested roll menu.",
+    adminOnly = true,
+    OnRun = function(self, client)
+        net.Start("ixVeritasOpenContestGM")
+        net.Send(client)
+    end
+})
+
 ix.command.Add("RollInitiative", {
 	description = "Roll 1d100 + bonus to enter initiative.",
 	arguments = { ix.type.number }, -- optional bonus
