@@ -11,6 +11,7 @@ util.AddNetworkString("ixVeritasOpenContestAttacker")
 util.AddNetworkString("ixVeritasContestSend")
 util.AddNetworkString("ixVeritasOpenContestDefender")
 util.AddNetworkString("ixVeritasContestResolve")
+util.AddNetworkString("ixVeritasOpenContestGM")
 
 util.AddNetworkString("ixVeritasEditNpc")
 util.AddNetworkString("ixVeritasSaveNpcData")

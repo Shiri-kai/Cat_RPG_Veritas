@@ -52,6 +52,12 @@ net.Receive("ixVeritasOpenContestDefender", function()
 	panel.attackerName = attackerName
 end)
 
+net.Receive("ixVeritasOpenContestGM", function()
+    if IsValid(ix.gui.contestGM) then
+        ix.gui.contestGM:Remove()
+    end
+    vgui.Create("ixVeritasContestGM")
+end)
 
 net.Receive("ixVeritasEditNpc", function()
 	local ent = net.ReadEntity()
